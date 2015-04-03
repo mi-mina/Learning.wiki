@@ -6,3 +6,6 @@ Jack Rusher. [Gist](https://gist.github.com/jackrusher). [Github](https://github
 Sam Aaron [Gist](https://gist.github.com/samaaron)
 * [spiragraph](https://gist.github.com/samaaron/2696735)
 * [Gen-art](https://github.com/samaaron/gen-art) Key examples from the book Generative Art by Matt Pearson translated from Processing into clj-processing
+
+Rogen Allen [Github](https://github.com/rogerallen)
+* [beatr](https://github.com/rogerallen/beatr) A Overtone beat-box that easily handles polyrhythms and displays the beats in a Quil GUI.
