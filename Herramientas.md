@@ -7,3 +7,6 @@
 ### Javascript
 * [Toxiclibsjs](http://haptic-data.com/toxiclibsjs/) Librerías de Toxiclibs para js. Con ejemplos como el polargraph
 * [D3js](http://d3js.org/) A JavaScript library for manipulating documents based on data.
+
+### geo.json
+* [world.geo.json] (https://github.com/johan/world.geo.json)
